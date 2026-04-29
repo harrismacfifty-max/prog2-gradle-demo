@@ -14,3 +14,13 @@ Erfrischt und gestärkt machte sich Markus auf den Weg, um die letzte Etappe sei
 
 Nachdem Markus sich im Shop mit Brot und einem Heiltrank versorgt hatte, setzte er seine Reise durch den Dungeon fort. Durch die Rast und die gekauften Vorräte war er wieder kampfbereit und konnte sich der nächsten Gefahr stellen. Sein Ziel blieb unverändert: Er musste tiefer in den Dungeon vordringen, weitere Gegner bezwingen und schließlich das Amulet finden.
 
+
+
+Nach kurzer Zeit hörte er Kratzen hinter einer morschen Holztür. Als er sie öffnete, stürzte sich eine weitere Ratte auf ihn. Der Kampf war kurz, aber laut genug, um weitere Gefahren in der Nähe anzukündigen.
+
+
+
+Ein schmaler Gang führte ihn tiefer in den Dungeon. Hinter einer halb zerfallenen Holztür lauerte ein gepanzerter Goblin, der den weiteren Weg bewachte. Markus stellte sich dem Kampf. Der Goblin traf ihn mit einem rostigen Dolch, doch Markus konnte den Angriff überstehen und den Gegner schließlich mit einem gezielten Schwerthieb besiegen.
+
+Nach dem Kampf spürte Markus die Folgen der Verletzung und trank den letzten Heiltrank aus seinem Rucksack. Während er den Raum untersuchte, fand er zwischen zerbrochenen Kisten einen kleinen Lederbeutel mit 12 Goldstücken. Gestärkt, erfahrener und mit etwas neuer Beute setzte Markus seine Suche nach dem Amulet fort.
+
