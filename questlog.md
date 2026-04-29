@@ -9,3 +9,8 @@ Immer wieder stieß Markus auf verschiedene Monster wie Goblins, Gnolle und soga
 Schließlich erreichte Markus einen versteckten Raum im Dungeon, in dem ein mysteriöser alter Zwerg auf ihn wartete. Dieser Zwerg entpuppte sich als ein Händler und besaß einen kleinen Shop, in dem er nützliche Gegenstände und Lebensmittel verkaufte. Markus trat ein und begann mit dem Zwerg zu verhandeln.
 
 Erfrischt und gestärkt machte sich Markus auf den Weg, um die letzte Etappe seiner Quest zu erfüllen. Er kämpfte gegen eine Horde von untoten Kreaturen und bestand Prüfungen, die kaum ein anderer Held überlebt hätte.
+
+
+
+Nachdem Markus sich im Shop mit Brot und einem Heiltrank versorgt hatte, setzte er seine Reise durch den Dungeon fort. Durch die Rast und die gekauften Vorräte war er wieder kampfbereit und konnte sich der nächsten Gefahr stellen. Sein Ziel blieb unverändert: Er musste tiefer in den Dungeon vordringen, weitere Gegner bezwingen und schließlich das Amulet finden.
+
